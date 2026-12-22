@@ -1,0 +1,902 @@
+{
+  "read_only/none": {
+    "access_mode": "read_only",
+    "modules": [],
+    "sha256": "d74c1a619b058812cd3e1b1ca2b26811b1e64ef2cc47d3769b4f73e6a50cf6d0"
+  },
+  "read_only/default": {
+    "access_mode": "read_only",
+    "modules": [
+      "eks-management",
+      "snapshot-management",
+      "cleanup-verification",
+      "ec2-management",
+      "ec2-recommendations",
+      "ebs-recommendations",
+      "ami-recommendations",
+      "ebs-snapshot-recommendations",
+      "eip-recommendations",
+      "nat-idle-recommendations",
+      "elb-idle-recommendations",
+      "vpce-idle-recommendations",
+      "ec2-stopped-recommendations",
+      "generation-recommendations",
+      "burstable-recommendations",
+      "extended-support-recommendations",
+      "eks-spot-recommendations",
+      "s3-recommendations",
+      "sagemaker-idle-recommendations",
+      "fsx-idle-recommendations",
+      "lambda-idle-recommendations",
+      "elasticache-recommendations",
+      "redshift-idle-recommendations",
+      "aurora-snapshot-management",
+      "ecr-recommendations",
+      "cost-explorer",
+      "activity-metrics"
+    ],
+    "sha256": "c5bd90d96bb4558d66667b4cb9dd6001df8eab144c1e819b37c67dd4db0d804f"
+  },
+  "read_only/all": {
+    "access_mode": "read_only",
+    "modules": [
+      "eks-management",
+      "ecs-management",
+      "redshift-management",
+      "rds-reserved-instances",
+      "snapshot-management",
+      "cleanup-verification",
+      "ec2-management",
+      "ec2-reserved-instances",
+      "savings-plans",
+      "ec2-recommendations",
+      "ebs-recommendations",
+      "ami-recommendations",
+      "ebs-snapshot-recommendations",
+      "eip-recommendations",
+      "nat-idle-recommendations",
+      "elb-idle-recommendations",
+      "vpce-idle-recommendations",
+      "ec2-stopped-recommendations",
+      "generation-recommendations",
+      "burstable-recommendations",
+      "extended-support-recommendations",
+      "eks-spot-recommendations",
+      "s3-recommendations",
+      "sagemaker-idle-recommendations",
+      "fsx-idle-recommendations",
+      "lambda-idle-recommendations",
+      "elasticache-recommendations",
+      "redshift-idle-recommendations",
+      "aurora-snapshot-management",
+      "ecr-recommendations",
+      "cost-explorer",
+      "activity-metrics"
+    ],
+    "sha256": "eb432e54db3a8bb29f8f7e989375acec32b4b999e1cb32b7accababbfc03c429"
+  },
+  "read_only/eks-management": {
+    "access_mode": "read_only",
+    "modules": [
+      "eks-management"
+    ],
+    "sha256": "a4937264d9fee4ded2bbdd99535e2381d73e4695effa6c5824733fc4758c3a27"
+  },
+  "read_only/ecs-management": {
+    "access_mode": "read_only",
+    "modules": [
+      "ecs-management"
+    ],
+    "sha256": "a7b31f02b61dc23dbf87565d193be25cd7c8b86e4b99a3561807214ab6a37e0b"
+  },
+  "read_only/redshift-management": {
+    "access_mode": "read_only",
+    "modules": [
+      "redshift-management"
+    ],
+    "sha256": "a10757f3ba7bfca5367aeebfa9ca44acf6e41028269eb20c988ca40fdc45a713"
+  },
+  "read_only/rds-reserved-instances": {
+    "access_mode": "read_only",
+    "modules": [
+      "rds-reserved-instances"
+    ],
+    "sha256": "0345edd0429b16fe830ade76b14ccbd4354cfaef0b48740c020ab5830fe1581f"
+  },
+  "read_only/snapshot-management": {
+    "access_mode": "read_only",
+    "modules": [
+      "snapshot-management"
+    ],
+    "sha256": "4c3f283f0c0593e914cb020b65ea611046db9fb9f8adccf5bc37663e3a2543fe"
+  },
+  "read_only/cleanup-verification": {
+    "access_mode": "read_only",
+    "modules": [
+      "cleanup-verification"
+    ],
+    "sha256": "18dfb4325d6bceccac031c3dc37ef2a848808eeceac601de02e3734a39858114"
+  },
+  "read_only/ec2-management": {
+    "access_mode": "read_only",
+    "modules": [
+      "ec2-management"
+    ],
+    "sha256": "6c7abb964abb32c2a21eb3e0b1daf1a716921756cc372ff5b802e9237bc87468"
+  },
+  "read_only/ec2-reserved-instances": {
+    "access_mode": "read_only",
+    "modules": [
+      "ec2-reserved-instances"
+    ],
+    "sha256": "95e64ff411225306f78a49ac339e131222e446bada27ed2b4ffeeb4925d5d6ee"
+  },
+  "read_only/savings-plans": {
+    "access_mode": "read_only",
+    "modules": [
+      "savings-plans"
+    ],
+    "sha256": "1511eed15f752897b587bef23248ef11e94c162a074fc6faca7f58271527b821"
+  },
+  "read_only/ec2-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "ec2-recommendations"
+    ],
+    "sha256": "ae67e257d77768616eb9747cb490026e2c7fe4b6d9ad4c0de54a87dc6671017d"
+  },
+  "read_only/ebs-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "ebs-recommendations"
+    ],
+    "sha256": "54cd23c59a6ed6915e642ba0643e36d6c4d00f5ca3a9212d3b9b7ff12f30fe39"
+  },
+  "read_only/ami-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "ami-recommendations"
+    ],
+    "sha256": "badfc6731f8a6ed442d8fc7c812c4181ee3a85907d7ef04c8819ef87d3f929ff"
+  },
+  "read_only/ebs-snapshot-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "ebs-snapshot-recommendations"
+    ],
+    "sha256": "b23aad8d6a41baf82e3c628148fcec33cee563e3921b37310e4fb55aa15f189a"
+  },
+  "read_only/eip-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "eip-recommendations"
+    ],
+    "sha256": "24b364821b96c9e9ff3735165d98439fcc0f590e0de9e6cde402bb028f8cd935"
+  },
+  "read_only/nat-idle-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "nat-idle-recommendations"
+    ],
+    "sha256": "63f26effc7749f040876268165c00cd8ec833f94e2bb557306177e5ddbb0da84"
+  },
+  "read_only/elb-idle-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "elb-idle-recommendations"
+    ],
+    "sha256": "59a71fe059a824d2f6cb130d674f2d888b5e5833ea05ef49995877aa1ab1f0f1"
+  },
+  "read_only/vpce-idle-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "vpce-idle-recommendations"
+    ],
+    "sha256": "43ae23a6cef01f07e62eae13e94060d513b34378bba3bad6f0c70c81c4481326"
+  },
+  "read_only/ec2-stopped-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "ec2-stopped-recommendations"
+    ],
+    "sha256": "54cd23c59a6ed6915e642ba0643e36d6c4d00f5ca3a9212d3b9b7ff12f30fe39"
+  },
+  "read_only/generation-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "generation-recommendations"
+    ],
+    "sha256": "d74c1a619b058812cd3e1b1ca2b26811b1e64ef2cc47d3769b4f73e6a50cf6d0"
+  },
+  "read_only/burstable-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "burstable-recommendations"
+    ],
+    "sha256": "7cee47dfc6ceef44e6c8f32b065899870909cc6abacb74e54a90ac9ce262252e"
+  },
+  "read_only/extended-support-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "extended-support-recommendations"
+    ],
+    "sha256": "778f492d48ae72da4abf75f57b836436da6cd1e299116590a68012c46b4144b1"
+  },
+  "read_only/eks-spot-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "eks-spot-recommendations"
+    ],
+    "sha256": "6bbc69fb26972820aa0462f91dd7b1e516e2d28266624218006c7d3b1c8937dd"
+  },
+  "read_only/s3-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "s3-recommendations"
+    ],
+    "sha256": "6c505fa1625e0917893bf42478b3dd941d28ce7672a5bd4fcf29b8d624ffbd3d"
+  },
+  "read_only/sagemaker-idle-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "sagemaker-idle-recommendations"
+    ],
+    "sha256": "3e8068de36349d88c832691efb9496cee551a0322fd6cbb214e47d77062efe2e"
+  },
+  "read_only/fsx-idle-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "fsx-idle-recommendations"
+    ],
+    "sha256": "d136b2e213c88608f4d7de1a853bb893fb20fa84b98af7726912b4a2c32a3f1e"
+  },
+  "read_only/lambda-idle-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "lambda-idle-recommendations"
+    ],
+    "sha256": "8b1cd160436b7e12d567da44c93d5aecf25da79742d6effa660ed5fc4a156482"
+  },
+  "read_only/elasticache-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "elasticache-recommendations"
+    ],
+    "sha256": "c3fee46de121edb4b69864cd1baf3ae9be35c3f8e6f4a631475750573c6932eb"
+  },
+  "read_only/redshift-idle-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "redshift-idle-recommendations"
+    ],
+    "sha256": "a4229e4e6b55603e5a40f8cb0d5129ff6eafecec5f6caba463102b8af1d1b371"
+  },
+  "read_only/aurora-snapshot-management": {
+    "access_mode": "read_only",
+    "modules": [
+      "aurora-snapshot-management"
+    ],
+    "sha256": "dfd709b3e9594ab104496781cd872ef26dc1ffaef281cdc396a1766b328ae0a0"
+  },
+  "read_only/ecr-recommendations": {
+    "access_mode": "read_only",
+    "modules": [
+      "ecr-recommendations"
+    ],
+    "sha256": "4a77e47d973b4e5a9ef1b54bb366c64e399c33ee4991e36724391a94c3dd4586"
+  },
+  "read_only/cost-explorer": {
+    "access_mode": "read_only",
+    "modules": [
+      "cost-explorer"
+    ],
+    "sha256": "3455fb754ea88307e7497a6d6c37d811fd52b70e70100f5a960dfdfbeb110753"
+  },
+  "read_only/activity-metrics": {
+    "access_mode": "read_only",
+    "modules": [
+      "activity-metrics"
+    ],
+    "sha256": "ae67e257d77768616eb9747cb490026e2c7fe4b6d9ad4c0de54a87dc6671017d"
+  },
+  "tag_scoped/none": {
+    "access_mode": "tag_scoped",
+    "modules": [],
+    "sha256": "14876bd18f0cc89271fdd10848018130a3db7e06e84af729473b07507f43c0f9"
+  },
+  "tag_scoped/default": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "eks-management",
+      "snapshot-management",
+      "cleanup-verification",
+      "ec2-management",
+      "ec2-recommendations",
+      "ebs-recommendations",
+      "ami-recommendations",
+      "ebs-snapshot-recommendations",
+      "eip-recommendations",
+      "nat-idle-recommendations",
+      "elb-idle-recommendations",
+      "vpce-idle-recommendations",
+      "ec2-stopped-recommendations",
+      "generation-recommendations",
+      "burstable-recommendations",
+      "extended-support-recommendations",
+      "eks-spot-recommendations",
+      "s3-recommendations",
+      "sagemaker-idle-recommendations",
+      "fsx-idle-recommendations",
+      "lambda-idle-recommendations",
+      "elasticache-recommendations",
+      "redshift-idle-recommendations",
+      "aurora-snapshot-management",
+      "ecr-recommendations",
+      "cost-explorer",
+      "activity-metrics"
+    ],
+    "sha256": "2bf8447cd4f056513c42aec3b44b765064bc0e1234392667997aa2c0aa28b7ee"
+  },
+  "tag_scoped/all": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "eks-management",
+      "ecs-management",
+      "redshift-management",
+      "rds-reserved-instances",
+      "snapshot-management",
+      "cleanup-verification",
+      "ec2-management",
+      "ec2-reserved-instances",
+      "savings-plans",
+      "ec2-recommendations",
+      "ebs-recommendations",
+      "ami-recommendations",
+      "ebs-snapshot-recommendations",
+      "eip-recommendations",
+      "nat-idle-recommendations",
+      "elb-idle-recommendations",
+      "vpce-idle-recommendations",
+      "ec2-stopped-recommendations",
+      "generation-recommendations",
+      "burstable-recommendations",
+      "extended-support-recommendations",
+      "eks-spot-recommendations",
+      "s3-recommendations",
+      "sagemaker-idle-recommendations",
+      "fsx-idle-recommendations",
+      "lambda-idle-recommendations",
+      "elasticache-recommendations",
+      "redshift-idle-recommendations",
+      "aurora-snapshot-management",
+      "ecr-recommendations",
+      "cost-explorer",
+      "activity-metrics"
+    ],
+    "sha256": "e7efcef901a2ec8a760162b2c7e9cbe642c48bbe940d40698fc8a9f6c935f99e"
+  },
+  "tag_scoped/eks-management": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "eks-management"
+    ],
+    "sha256": "196bddfa66bb194e9f3406980c343f49b2ce8c841b32de96be0521b3d416f659"
+  },
+  "tag_scoped/ecs-management": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "ecs-management"
+    ],
+    "sha256": "68148da7b01f0ee1eb79c8517ff0ab4b552ffa88ffe63a26017972c25f9edbf0"
+  },
+  "tag_scoped/redshift-management": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "redshift-management"
+    ],
+    "sha256": "82dd752c6f5786d2d0a78c6753d16a1d0ae55da004a4e9a2f1d10e0728665363"
+  },
+  "tag_scoped/rds-reserved-instances": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "rds-reserved-instances"
+    ],
+    "sha256": "fb9afff20276f2b2b16fcdbaf9419305d51d6ec436036eefabaf40977b0db82a"
+  },
+  "tag_scoped/snapshot-management": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "snapshot-management"
+    ],
+    "sha256": "cf8d64b59fc4eac8f8bc895f2d2c384bba78b11e3537906b2ad1f6169ec46f09"
+  },
+  "tag_scoped/cleanup-verification": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "cleanup-verification"
+    ],
+    "sha256": "5838935ad9133704274d03c8b10436c617a556bddb982a4fa802728687b0fc5a"
+  },
+  "tag_scoped/ec2-management": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "ec2-management"
+    ],
+    "sha256": "716fce81955cbc52e2e5857ea5c66dbaa4bf6bc72e532bb73a16b688ad8b47e8"
+  },
+  "tag_scoped/ec2-reserved-instances": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "ec2-reserved-instances"
+    ],
+    "sha256": "7846d752af12ff23ce4283be3fd137cb6efe7d6b029887f3d162783311825707"
+  },
+  "tag_scoped/savings-plans": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "savings-plans"
+    ],
+    "sha256": "276ecd29b97cdeaf57afe9d1d3f4ca580a3178cc27cfc913e6728dcc567fa429"
+  },
+  "tag_scoped/ec2-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "ec2-recommendations"
+    ],
+    "sha256": "576ed200081e0e2a0d48c44e426ded3ec7c1fd848d7d20e22aea98646bb2ed69"
+  },
+  "tag_scoped/ebs-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "ebs-recommendations"
+    ],
+    "sha256": "61011345b0fda1022023f2b2648ec86feb812f00739c7675f883447e89514372"
+  },
+  "tag_scoped/ami-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "ami-recommendations"
+    ],
+    "sha256": "d1c32857d62485b8a91799554c09be674341bbd8145b0d6967d0b6d3e7cef58d"
+  },
+  "tag_scoped/ebs-snapshot-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "ebs-snapshot-recommendations"
+    ],
+    "sha256": "2d7d0fd08a505a0668709b32904c62497aa5331264f7e3e26daf1391aed4954e"
+  },
+  "tag_scoped/eip-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "eip-recommendations"
+    ],
+    "sha256": "5e895cd9ae8d52ac3af3de3c50a465a2bdff7675fb2322101a233e829be50b76"
+  },
+  "tag_scoped/nat-idle-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "nat-idle-recommendations"
+    ],
+    "sha256": "5c90c07c989d0259ff4dfe4272aa2da6bb62f9c896defe396ad4c8071f9b2255"
+  },
+  "tag_scoped/elb-idle-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "elb-idle-recommendations"
+    ],
+    "sha256": "2c11f765c0936da43c65529cfb15ab4c0879395dace7cf2c3eb82934fe0cc9e3"
+  },
+  "tag_scoped/vpce-idle-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "vpce-idle-recommendations"
+    ],
+    "sha256": "39d463618fe63dc26a7181ca439b1ca02a38010064d5cb9b769e75fb8099cc78"
+  },
+  "tag_scoped/ec2-stopped-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "ec2-stopped-recommendations"
+    ],
+    "sha256": "61011345b0fda1022023f2b2648ec86feb812f00739c7675f883447e89514372"
+  },
+  "tag_scoped/generation-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "generation-recommendations"
+    ],
+    "sha256": "14876bd18f0cc89271fdd10848018130a3db7e06e84af729473b07507f43c0f9"
+  },
+  "tag_scoped/burstable-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "burstable-recommendations"
+    ],
+    "sha256": "b8925803ee5df318d6d2b7f965b0f3fba60a076460049665255226fd735f417b"
+  },
+  "tag_scoped/extended-support-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "extended-support-recommendations"
+    ],
+    "sha256": "a6b2b8f4d690a24bbfa93c0948f28b4fd88ee313c8f268cb8e6fc92c826bb683"
+  },
+  "tag_scoped/eks-spot-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "eks-spot-recommendations"
+    ],
+    "sha256": "8c97afee0959ebe1b753d34c1b7f414a96d5bd6945c104babf3bac8737502e8d"
+  },
+  "tag_scoped/s3-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "s3-recommendations"
+    ],
+    "sha256": "bd25367720f712034efe110930aa79aa84a919f71ed47f36ca5fc4a34ebc2c0c"
+  },
+  "tag_scoped/sagemaker-idle-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "sagemaker-idle-recommendations"
+    ],
+    "sha256": "7d8685e55d45464c74985339b6809e7a6ccf811662bde7cb5bf6a963da8d8ded"
+  },
+  "tag_scoped/fsx-idle-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "fsx-idle-recommendations"
+    ],
+    "sha256": "e2624b137933ecb2dd7b13b4aa4a3038ddded39e6014367b4881a5c15336c485"
+  },
+  "tag_scoped/lambda-idle-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "lambda-idle-recommendations"
+    ],
+    "sha256": "dc71530c254702da67e56ed3a964f5a0fbf74d86a5e97175000156aa359d5f71"
+  },
+  "tag_scoped/elasticache-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "elasticache-recommendations"
+    ],
+    "sha256": "29225be712d7ab1348ea69e1a4442045374bdf9272d7c3fcb72781de72802871"
+  },
+  "tag_scoped/redshift-idle-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "redshift-idle-recommendations"
+    ],
+    "sha256": "dd38edebc30960895d5dd6770c003b39709947772cf27104cc2295963c4ae7bc"
+  },
+  "tag_scoped/aurora-snapshot-management": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "aurora-snapshot-management"
+    ],
+    "sha256": "acedeb4ad6ca0973396b9556191686e775a025c649b943b4d1026e89e2d6e4ec"
+  },
+  "tag_scoped/ecr-recommendations": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "ecr-recommendations"
+    ],
+    "sha256": "5c3908c6d979c2e15a3cca3f771e4fb1eaddb7e05f1f3a85bfadc0e023ada198"
+  },
+  "tag_scoped/cost-explorer": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "cost-explorer"
+    ],
+    "sha256": "1a8ada223cbd8954aeade2a941773d362496cec209d4c3463e8ddfaac0695df3"
+  },
+  "tag_scoped/activity-metrics": {
+    "access_mode": "tag_scoped",
+    "modules": [
+      "activity-metrics"
+    ],
+    "sha256": "576ed200081e0e2a0d48c44e426ded3ec7c1fd848d7d20e22aea98646bb2ed69"
+  },
+  "account_wide/none": {
+    "access_mode": "account_wide",
+    "modules": [],
+    "sha256": "67b46880d4c175a16693bba3e371d95f83c359a945263c2ec16fa8c001721a28"
+  },
+  "account_wide/default": {
+    "access_mode": "account_wide",
+    "modules": [
+      "eks-management",
+      "snapshot-management",
+      "cleanup-verification",
+      "ec2-management",
+      "ec2-recommendations",
+      "ebs-recommendations",
+      "ami-recommendations",
+      "ebs-snapshot-recommendations",
+      "eip-recommendations",
+      "nat-idle-recommendations",
+      "elb-idle-recommendations",
+      "vpce-idle-recommendations",
+      "ec2-stopped-recommendations",
+      "generation-recommendations",
+      "burstable-recommendations",
+      "extended-support-recommendations",
+      "eks-spot-recommendations",
+      "s3-recommendations",
+      "sagemaker-idle-recommendations",
+      "fsx-idle-recommendations",
+      "lambda-idle-recommendations",
+      "elasticache-recommendations",
+      "redshift-idle-recommendations",
+      "aurora-snapshot-management",
+      "ecr-recommendations",
+      "cost-explorer",
+      "activity-metrics"
+    ],
+    "sha256": "7e61ada59ac7f224b050d1a11ead95e4e4ff0d751b36210d68cafe420f9cd44b"
+  },
+  "account_wide/all": {
+    "access_mode": "account_wide",
+    "modules": [
+      "eks-management",
+      "ecs-management",
+      "redshift-management",
+      "rds-reserved-instances",
+      "snapshot-management",
+      "cleanup-verification",
+      "ec2-management",
+      "ec2-reserved-instances",
+      "savings-plans",
+      "ec2-recommendations",
+      "ebs-recommendations",
+      "ami-recommendations",
+      "ebs-snapshot-recommendations",
+      "eip-recommendations",
+      "nat-idle-recommendations",
+      "elb-idle-recommendations",
+      "vpce-idle-recommendations",
+      "ec2-stopped-recommendations",
+      "generation-recommendations",
+      "burstable-recommendations",
+      "extended-support-recommendations",
+      "eks-spot-recommendations",
+      "s3-recommendations",
+      "sagemaker-idle-recommendations",
+      "fsx-idle-recommendations",
+      "lambda-idle-recommendations",
+      "elasticache-recommendations",
+      "redshift-idle-recommendations",
+      "aurora-snapshot-management",
+      "ecr-recommendations",
+      "cost-explorer",
+      "activity-metrics"
+    ],
+    "sha256": "cba7a344759d77c3e01b6673130a849840b1d92561b2d066dd3eb1d220088b9b"
+  },
+  "account_wide/eks-management": {
+    "access_mode": "account_wide",
+    "modules": [
+      "eks-management"
+    ],
+    "sha256": "512f433866ce77a0b5461b949016b9ee0c6defbe878b5070c5ef001888dd248e"
+  },
+  "account_wide/ecs-management": {
+    "access_mode": "account_wide",
+    "modules": [
+      "ecs-management"
+    ],
+    "sha256": "05ddf0aa8b0b306d64e18faa1465382dcdeb021da9b1f46f2eedf0207f703a31"
+  },
+  "account_wide/redshift-management": {
+    "access_mode": "account_wide",
+    "modules": [
+      "redshift-management"
+    ],
+    "sha256": "67fccfd00ba29a266e92f87c0d03d0ac4ac2c16006ace9b4d53dffcf8b8cab49"
+  },
+  "account_wide/rds-reserved-instances": {
+    "access_mode": "account_wide",
+    "modules": [
+      "rds-reserved-instances"
+    ],
+    "sha256": "85815fc6f86088d6aa38362bf2e62905fa5a01f4362b27295183480b06bedd45"
+  },
+  "account_wide/snapshot-management": {
+    "access_mode": "account_wide",
+    "modules": [
+      "snapshot-management"
+    ],
+    "sha256": "4bd619c773787e6afb9bd7b59b99bc32ebf16f0fea0fd231f5ab5376ad962509"
+  },
+  "account_wide/cleanup-verification": {
+    "access_mode": "account_wide",
+    "modules": [
+      "cleanup-verification"
+    ],
+    "sha256": "bf5937c2da2d33480daa6f2e78457bed93798e4d416c4cc1ee3fdaa0967ee4c1"
+  },
+  "account_wide/ec2-management": {
+    "access_mode": "account_wide",
+    "modules": [
+      "ec2-management"
+    ],
+    "sha256": "2d030b0503fe77c0e762d5428c2b7faea02bc7c2fd75a13b1d316b5e7b93b0ff"
+  },
+  "account_wide/ec2-reserved-instances": {
+    "access_mode": "account_wide",
+    "modules": [
+      "ec2-reserved-instances"
+    ],
+    "sha256": "cbffd67bb25b9fcc7085cf7dee9c96c6d30c68e3d68dc740b0a4fcc04938b310"
+  },
+  "account_wide/savings-plans": {
+    "access_mode": "account_wide",
+    "modules": [
+      "savings-plans"
+    ],
+    "sha256": "3236c4a4d40ec46e5b3dba1d622180f06002be378c949c05fdac3769de9a0cb1"
+  },
+  "account_wide/ec2-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "ec2-recommendations"
+    ],
+    "sha256": "0229af93378c5e55ea7ae9488a353fd412f4e747a8e8a3689e0d2a453500a5c1"
+  },
+  "account_wide/ebs-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "ebs-recommendations"
+    ],
+    "sha256": "b6d90d9e77fdb115c224d0456ccde6a141e9a5d489d9064b89b249738698a849"
+  },
+  "account_wide/ami-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "ami-recommendations"
+    ],
+    "sha256": "42b333801ee6d76bcd3326480807d30c6eea78e8411927ccffffab1b23a13ecc"
+  },
+  "account_wide/ebs-snapshot-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "ebs-snapshot-recommendations"
+    ],
+    "sha256": "b3e8e517ecf40e8d43d471a230b83ac724f52556518d9334c00ff2a8944c43d3"
+  },
+  "account_wide/eip-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "eip-recommendations"
+    ],
+    "sha256": "9f764213cfb263ca8e05c10bfa31956907219c64985fed68cc6fdb650d5d2e57"
+  },
+  "account_wide/nat-idle-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "nat-idle-recommendations"
+    ],
+    "sha256": "68b76feca331a09a4b9da3a1579a4749b59946095147975a48a6cf7a2779da38"
+  },
+  "account_wide/elb-idle-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "elb-idle-recommendations"
+    ],
+    "sha256": "49561005873fa3ba76578637d9d85f4bf9c90518d5f40856a114b2d6ec8a4c30"
+  },
+  "account_wide/vpce-idle-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "vpce-idle-recommendations"
+    ],
+    "sha256": "5fc5b1d2e9c993b47e08f6028f0063e11f3efc52d922b3a5e151e7db5eb4e927"
+  },
+  "account_wide/ec2-stopped-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "ec2-stopped-recommendations"
+    ],
+    "sha256": "b6d90d9e77fdb115c224d0456ccde6a141e9a5d489d9064b89b249738698a849"
+  },
+  "account_wide/generation-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "generation-recommendations"
+    ],
+    "sha256": "67b46880d4c175a16693bba3e371d95f83c359a945263c2ec16fa8c001721a28"
+  },
+  "account_wide/burstable-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "burstable-recommendations"
+    ],
+    "sha256": "696c7b74791493b760b8f1708e87e1188a17bef746513a93e55a906201f950a7"
+  },
+  "account_wide/extended-support-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "extended-support-recommendations"
+    ],
+    "sha256": "9530cc45cb5f043e71e472eafc5e292a0933271cdbfca3c4cae945ca554c2b99"
+  },
+  "account_wide/eks-spot-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "eks-spot-recommendations"
+    ],
+    "sha256": "b50095cdd47d5f44ea573a767c657fc8f8ccae5829adac739735ef184f43b6be"
+  },
+  "account_wide/s3-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "s3-recommendations"
+    ],
+    "sha256": "2501489e839183111d66086d6bb190de9c3c2d1638fb2a3fabd6ad54f04f0bbd"
+  },
+  "account_wide/sagemaker-idle-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "sagemaker-idle-recommendations"
+    ],
+    "sha256": "12e2cb61357d303342143fd96cebcc980589c995a710b52fd71d345fcb3d2280"
+  },
+  "account_wide/fsx-idle-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "fsx-idle-recommendations"
+    ],
+    "sha256": "a4ab03f9e1b646e0f013574823a83862cd050aa73236b358dd45f676f2cb8a7a"
+  },
+  "account_wide/lambda-idle-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "lambda-idle-recommendations"
+    ],
+    "sha256": "0613c8374503a96b4a15457fecd9c2b1c4b9241ccf5a5f98a7c11331dbfc3314"
+  },
+  "account_wide/elasticache-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "elasticache-recommendations"
+    ],
+    "sha256": "05b647d890c66ebd47d19a17e135e733ee2427fb244be60541bc9bc8f7fd8fe7"
+  },
+  "account_wide/redshift-idle-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "redshift-idle-recommendations"
+    ],
+    "sha256": "395fe9a48e254d8881add4046b3ad86fff40b9b5dcee3d60535a376e1a6f8745"
+  },
+  "account_wide/aurora-snapshot-management": {
+    "access_mode": "account_wide",
+    "modules": [
+      "aurora-snapshot-management"
+    ],
+    "sha256": "9a3d98ec634ac2b2ff2fac9f986959ff9f1cc9317ab3e557693ad8a2e375a762"
+  },
+  "account_wide/ecr-recommendations": {
+    "access_mode": "account_wide",
+    "modules": [
+      "ecr-recommendations"
+    ],
+    "sha256": "7b7646fff41c2d3c881cc32c698b9273d2d01c88494fcb7070d968db835b880c"
+  },
+  "account_wide/cost-explorer": {
+    "access_mode": "account_wide",
+    "modules": [
+      "cost-explorer"
+    ],
+    "sha256": "b6829508f5966db5f164ed6f4da51beee85f5e8dc61bec089d46e9e0264342d9"
+  },
+  "account_wide/activity-metrics": {
+    "access_mode": "account_wide",
+    "modules": [
+      "activity-metrics"
+    ],
+    "sha256": "0229af93378c5e55ea7ae9488a353fd412f4e747a8e8a3689e0d2a453500a5c1"
+  }
+}

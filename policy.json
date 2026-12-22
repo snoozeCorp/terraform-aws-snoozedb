@@ -1,0 +1,1238 @@
+{
+  "role_name": "SnoozeDBAccessRole",
+  "required_modules": [
+    "resource-tagging",
+    "rds-management"
+  ],
+  "default_modules": [
+    "eks-management",
+    "snapshot-management",
+    "cleanup-verification",
+    "ec2-management",
+    "ec2-recommendations",
+    "ebs-recommendations",
+    "ami-recommendations",
+    "ebs-snapshot-recommendations",
+    "eip-recommendations",
+    "nat-idle-recommendations",
+    "elb-idle-recommendations",
+    "vpce-idle-recommendations",
+    "ec2-stopped-recommendations",
+    "generation-recommendations",
+    "burstable-recommendations",
+    "extended-support-recommendations",
+    "eks-spot-recommendations",
+    "s3-recommendations",
+    "sagemaker-idle-recommendations",
+    "fsx-idle-recommendations",
+    "lambda-idle-recommendations",
+    "elasticache-recommendations",
+    "redshift-idle-recommendations",
+    "aurora-snapshot-management",
+    "ecr-recommendations",
+    "cost-explorer",
+    "activity-metrics"
+  ],
+  "modules": {
+    "resource-tagging": [
+      "rds:AddTagsToResource",
+      "ec2:CreateTags",
+      "ec2:DescribeInstances",
+      "eks:TagResource",
+      "rds:RemoveTagsFromResource",
+      "ec2:DeleteTags",
+      "eks:UntagResource"
+    ],
+    "eks-management": [
+      "eks:ListClusters",
+      "eks:DescribeCluster",
+      "eks:ListNodegroups",
+      "eks:DescribeNodegroup",
+      "eks:ListFargateProfiles",
+      "eks:UpdateNodegroupConfig",
+      "eks:DescribeUpdate",
+      "autoscaling:DescribeAutoScalingGroups",
+      "autoscaling:SuspendProcesses",
+      "autoscaling:ResumeProcesses"
+    ],
+    "ecs-management": [
+      "ecs:ListClusters",
+      "ecs:DescribeClusters",
+      "ecs:ListServices",
+      "ecs:DescribeServices",
+      "ecs:DescribeTaskDefinition",
+      "application-autoscaling:DescribeScalableTargets",
+      "application-autoscaling:ListTagsForResource",
+      "ecs:UpdateService",
+      "application-autoscaling:RegisterScalableTarget"
+    ],
+    "redshift-management": [
+      "redshift:DescribeClusters",
+      "redshift:DescribeDataSharesForProducer",
+      "redshift:DescribeInboundIntegrations",
+      "redshift:PauseCluster",
+      "redshift:ResumeCluster"
+    ],
+    "rds-management": [
+      "ec2:DescribeRegions",
+      "rds:DescribeDBInstances",
+      "rds:ListTagsForResource",
+      "rds:StartDBInstance",
+      "rds:StopDBInstance"
+    ],
+    "rds-reserved-instances": [
+      "rds:DescribeReservedDBInstances"
+    ],
+    "snapshot-management": [
+      "rds:DescribeDBSnapshots"
+    ],
+    "cleanup-verification": [
+      "cloudtrail:LookupEvents"
+    ],
+    "ec2-management": [
+      "ec2:DescribeInstances",
+      "ec2:DescribeInstanceStatus",
+      "ec2:StartInstances",
+      "ec2:StopInstances"
+    ],
+    "ec2-reserved-instances": [
+      "ec2:DescribeReservedInstances"
+    ],
+    "savings-plans": [
+      "ce:GetSavingsPlansCoverage"
+    ],
+    "ec2-recommendations": [
+      "ec2:DescribeInstances",
+      "cloudwatch:GetMetricData"
+    ],
+    "ebs-recommendations": [
+      "ec2:DescribeVolumes"
+    ],
+    "ami-recommendations": [
+      "ec2:DescribeImages",
+      "ec2:DescribeSnapshots"
+    ],
+    "ebs-snapshot-recommendations": [
+      "ec2:DescribeSnapshots",
+      "ec2:DescribeVolumes",
+      "ec2:DescribeImages"
+    ],
+    "eip-recommendations": [
+      "ec2:DescribeAddresses"
+    ],
+    "nat-idle-recommendations": [
+      "ec2:DescribeNatGateways",
+      "cloudwatch:GetMetricData"
+    ],
+    "elb-idle-recommendations": [
+      "elasticloadbalancing:DescribeLoadBalancers",
+      "elasticloadbalancing:DescribeTargetGroups",
+      "elasticloadbalancing:DescribeTargetHealth",
+      "cloudwatch:GetMetricData"
+    ],
+    "vpce-idle-recommendations": [
+      "ec2:DescribeVpcEndpoints",
+      "cloudwatch:GetMetricData"
+    ],
+    "ec2-stopped-recommendations": [
+      "ec2:DescribeInstances",
+      "ec2:DescribeVolumes"
+    ],
+    "generation-recommendations": [
+      "ec2:DescribeInstances",
+      "rds:DescribeDBInstances"
+    ],
+    "burstable-recommendations": [
+      "ec2:DescribeInstances",
+      "ec2:DescribeInstanceCreditSpecifications",
+      "rds:DescribeDBInstances",
+      "cloudwatch:GetMetricData"
+    ],
+    "extended-support-recommendations": [
+      "rds:DescribeDBInstances",
+      "rds:DescribeDBClusters",
+      "rds:DescribeDBMajorEngineVersions",
+      "eks:ListClusters",
+      "eks:DescribeCluster",
+      "eks:DescribeClusterVersions"
+    ],
+    "eks-spot-recommendations": [
+      "ec2:DescribeSpotPriceHistory",
+      "ec2:DescribeInstances",
+      "eks:ListClusters",
+      "eks:DescribeCluster",
+      "eks:ListNodegroups",
+      "eks:DescribeNodegroup"
+    ],
+    "s3-recommendations": [
+      "s3:ListAllMyBuckets",
+      "s3:ListBucketMultipartUploads",
+      "s3:ListMultipartUploadParts",
+      "s3:GetLifecycleConfiguration",
+      "cloudwatch:GetMetricData"
+    ],
+    "sagemaker-idle-recommendations": [
+      "sagemaker:ListEndpoints",
+      "sagemaker:DescribeEndpoint",
+      "sagemaker:DescribeEndpointConfig",
+      "cloudwatch:GetMetricData"
+    ],
+    "fsx-idle-recommendations": [
+      "fsx:DescribeFileSystems",
+      "cloudwatch:GetMetricData"
+    ],
+    "lambda-idle-recommendations": [
+      "lambda:ListFunctions",
+      "lambda:ListProvisionedConcurrencyConfigs",
+      "lambda:ListAliases",
+      "cloudwatch:GetMetricData"
+    ],
+    "elasticache-recommendations": [
+      "elasticache:DescribeReplicationGroups",
+      "elasticache:DescribeCacheClusters",
+      "cloudwatch:GetMetricData"
+    ],
+    "redshift-idle-recommendations": [
+      "redshift:DescribeClusters",
+      "redshift:DescribeDataSharesForProducer",
+      "redshift:DescribeInboundIntegrations",
+      "cloudwatch:GetMetricData"
+    ],
+    "aurora-snapshot-management": [
+      "rds:DescribeDBClusterSnapshots",
+      "rds:DescribeDBClusters"
+    ],
+    "ecr-recommendations": [
+      "ecr:DescribeRepositories",
+      "ecr:DescribeImages"
+    ],
+    "cost-explorer": [
+      "ce:GetCostAndUsage"
+    ],
+    "activity-metrics": [
+      "cloudwatch:GetMetricData"
+    ]
+  },
+  "statements": {
+    "read_only": [
+      {
+        "Sid": "Read",
+        "Effect": "Allow",
+        "Action": [
+          "ec2:DescribeInstances",
+          "eks:ListClusters",
+          "autoscaling:DescribeAutoScalingGroups",
+          "ecs:ListClusters",
+          "ecs:DescribeClusters",
+          "ecs:ListServices",
+          "ecs:DescribeServices",
+          "ecs:DescribeTaskDefinition",
+          "application-autoscaling:DescribeScalableTargets",
+          "application-autoscaling:ListTagsForResource",
+          "redshift:DescribeClusters",
+          "redshift:DescribeDataSharesForProducer",
+          "redshift:DescribeInboundIntegrations",
+          "ec2:DescribeRegions",
+          "rds:DescribeDBInstances",
+          "rds:ListTagsForResource",
+          "rds:DescribeReservedDBInstances",
+          "rds:DescribeDBSnapshots",
+          "cloudtrail:LookupEvents",
+          "ec2:DescribeInstanceStatus",
+          "ec2:DescribeReservedInstances",
+          "ce:GetSavingsPlansCoverage",
+          "cloudwatch:GetMetricData",
+          "ec2:DescribeVolumes",
+          "ec2:DescribeImages",
+          "ec2:DescribeSnapshots",
+          "ec2:DescribeAddresses",
+          "ec2:DescribeNatGateways",
+          "elasticloadbalancing:DescribeLoadBalancers",
+          "elasticloadbalancing:DescribeTargetGroups",
+          "elasticloadbalancing:DescribeTargetHealth",
+          "ec2:DescribeVpcEndpoints",
+          "ec2:DescribeInstanceCreditSpecifications",
+          "rds:DescribeDBClusters",
+          "rds:DescribeDBMajorEngineVersions",
+          "eks:DescribeClusterVersions",
+          "ec2:DescribeSpotPriceHistory",
+          "s3:ListAllMyBuckets",
+          "s3:ListBucketMultipartUploads",
+          "s3:ListMultipartUploadParts",
+          "s3:GetLifecycleConfiguration",
+          "sagemaker:ListEndpoints",
+          "sagemaker:DescribeEndpoint",
+          "sagemaker:DescribeEndpointConfig",
+          "fsx:DescribeFileSystems",
+          "lambda:ListFunctions",
+          "lambda:ListProvisionedConcurrencyConfigs",
+          "lambda:ListAliases",
+          "elasticache:DescribeReplicationGroups",
+          "elasticache:DescribeCacheClusters",
+          "rds:DescribeDBClusterSnapshots",
+          "ecr:DescribeRepositories",
+          "ecr:DescribeImages",
+          "ce:GetCostAndUsage"
+        ],
+        "Resource": "*"
+      },
+      {
+        "Sid": "ReadEks",
+        "Effect": "Allow",
+        "Action": [
+          "eks:DescribeCluster",
+          "eks:ListNodegroups",
+          "eks:DescribeNodegroup",
+          "eks:ListFargateProfiles",
+          "eks:DescribeUpdate"
+        ],
+        "Resource": [
+          "arn:${AWS::Partition}:eks:*:${AWS::AccountId}:cluster/*",
+          "arn:${AWS::Partition}:eks:*:${AWS::AccountId}:nodegroup/*"
+        ]
+      },
+      {
+        "Sid": "ReadOwnRole",
+        "Effect": "Allow",
+        "Action": [
+          "iam:GetRole"
+        ],
+        "Resource": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/SnoozeDBAccessRole"
+      }
+    ],
+    "tag_scoped": [
+      {
+        "Sid": "Read",
+        "Effect": "Allow",
+        "Action": [
+          "ec2:DescribeInstances",
+          "eks:ListClusters",
+          "autoscaling:DescribeAutoScalingGroups",
+          "ecs:ListClusters",
+          "ecs:DescribeClusters",
+          "ecs:ListServices",
+          "ecs:DescribeServices",
+          "ecs:DescribeTaskDefinition",
+          "application-autoscaling:DescribeScalableTargets",
+          "application-autoscaling:ListTagsForResource",
+          "redshift:DescribeClusters",
+          "redshift:DescribeDataSharesForProducer",
+          "redshift:DescribeInboundIntegrations",
+          "ec2:DescribeRegions",
+          "rds:DescribeDBInstances",
+          "rds:ListTagsForResource",
+          "rds:DescribeReservedDBInstances",
+          "rds:DescribeDBSnapshots",
+          "cloudtrail:LookupEvents",
+          "ec2:DescribeInstanceStatus",
+          "ec2:DescribeReservedInstances",
+          "ce:GetSavingsPlansCoverage",
+          "cloudwatch:GetMetricData",
+          "ec2:DescribeVolumes",
+          "ec2:DescribeImages",
+          "ec2:DescribeSnapshots",
+          "ec2:DescribeAddresses",
+          "ec2:DescribeNatGateways",
+          "elasticloadbalancing:DescribeLoadBalancers",
+          "elasticloadbalancing:DescribeTargetGroups",
+          "elasticloadbalancing:DescribeTargetHealth",
+          "ec2:DescribeVpcEndpoints",
+          "ec2:DescribeInstanceCreditSpecifications",
+          "rds:DescribeDBClusters",
+          "rds:DescribeDBMajorEngineVersions",
+          "eks:DescribeClusterVersions",
+          "ec2:DescribeSpotPriceHistory",
+          "s3:ListAllMyBuckets",
+          "s3:ListBucketMultipartUploads",
+          "s3:ListMultipartUploadParts",
+          "s3:GetLifecycleConfiguration",
+          "sagemaker:ListEndpoints",
+          "sagemaker:DescribeEndpoint",
+          "sagemaker:DescribeEndpointConfig",
+          "fsx:DescribeFileSystems",
+          "lambda:ListFunctions",
+          "lambda:ListProvisionedConcurrencyConfigs",
+          "lambda:ListAliases",
+          "elasticache:DescribeReplicationGroups",
+          "elasticache:DescribeCacheClusters",
+          "rds:DescribeDBClusterSnapshots",
+          "ecr:DescribeRepositories",
+          "ecr:DescribeImages",
+          "ce:GetCostAndUsage"
+        ],
+        "Resource": "*"
+      },
+      {
+        "Sid": "ReadEks",
+        "Effect": "Allow",
+        "Action": [
+          "eks:DescribeCluster",
+          "eks:ListNodegroups",
+          "eks:DescribeNodegroup",
+          "eks:ListFargateProfiles",
+          "eks:DescribeUpdate"
+        ],
+        "Resource": [
+          "arn:${AWS::Partition}:eks:*:${AWS::AccountId}:cluster/*",
+          "arn:${AWS::Partition}:eks:*:${AWS::AccountId}:nodegroup/*"
+        ]
+      },
+      {
+        "Sid": "ReadOwnRole",
+        "Effect": "Allow",
+        "Action": [
+          "iam:GetRole"
+        ],
+        "Resource": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/SnoozeDBAccessRole"
+      },
+      {
+        "Sid": "OptedInInstances",
+        "Effect": "Allow",
+        "Action": [
+          "rds:StartDBInstance",
+          "rds:StopDBInstance",
+          "ec2:StartInstances",
+          "ec2:StopInstances"
+        ],
+        "Resource": [
+          "arn:${AWS::Partition}:rds:*:${AWS::AccountId}:db:*",
+          "arn:${AWS::Partition}:ec2:*:${AWS::AccountId}:instance/*"
+        ],
+        "Condition": {
+          "StringEquals": {
+            "aws:ResourceTag/snoozedb:managed": "true"
+          }
+        }
+      },
+      {
+        "Sid": "OptedInRedshift",
+        "Effect": "Allow",
+        "Action": [
+          "redshift:PauseCluster",
+          "redshift:ResumeCluster"
+        ],
+        "Resource": "arn:${AWS::Partition}:redshift:*:${AWS::AccountId}:cluster:*",
+        "Condition": {
+          "StringEquals": {
+            "aws:ResourceTag/snoozedb:managed": "true"
+          }
+        }
+      },
+      {
+        "Sid": "OptedInEks",
+        "Effect": "Allow",
+        "Action": [
+          "eks:UpdateNodegroupConfig"
+        ],
+        "Resource": "arn:${AWS::Partition}:eks:*:${AWS::AccountId}:nodegroup/*",
+        "Condition": {
+          "StringEquals": {
+            "aws:ResourceTag/snoozedb:managed": "true"
+          }
+        }
+      },
+      {
+        "Sid": "OptedInEksGroups",
+        "Effect": "Allow",
+        "Action": [
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringLike": {
+            "autoscaling:ResourceTag/eks:cluster-name": "*"
+          },
+          "StringEquals": {
+            "aws:ResourceTag/snoozedb:managed": "true"
+          }
+        }
+      },
+      {
+        "Sid": "OptedInEcs",
+        "Effect": "Allow",
+        "Action": [
+          "ecs:UpdateService"
+        ],
+        "Resource": "arn:${AWS::Partition}:ecs:*:${AWS::AccountId}:service/*",
+        "Condition": {
+          "StringEquals": {
+            "aws:ResourceTag/snoozedb:managed": "true"
+          }
+        }
+      },
+      {
+        "Sid": "OptedInEcsScaling",
+        "Effect": "Allow",
+        "Action": [
+          "application-autoscaling:RegisterScalableTarget"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEquals": {
+            "application-autoscaling:service-namespace": "ecs",
+            "application-autoscaling:scalable-dimension": "ecs:service:DesiredCount",
+            "aws:ResourceTag/snoozedb:managed": "true"
+          }
+        }
+      },
+      {
+        "Sid": "OptedInAddTags",
+        "Effect": "Allow",
+        "Action": [
+          "rds:AddTagsToResource",
+          "ec2:CreateTags",
+          "eks:TagResource"
+        ],
+        "Resource": [
+          "arn:${AWS::Partition}:rds:*:${AWS::AccountId}:db:*",
+          "arn:${AWS::Partition}:ec2:*:${AWS::AccountId}:instance/*",
+          "arn:${AWS::Partition}:eks:*:${AWS::AccountId}:cluster/*",
+          "arn:${AWS::Partition}:eks:*:${AWS::AccountId}:nodegroup/*"
+        ],
+        "Condition": {
+          "ForAllValues:StringLike": {
+            "aws:TagKeys": [
+              "snoozedb:tag:*",
+              "snoozedb:env"
+            ]
+          },
+          "Null": {
+            "aws:TagKeys": "false"
+          },
+          "StringEqualsIfExists": {
+            "aws:RequestTag/snoozedb:env": "production"
+          },
+          "StringEquals": {
+            "aws:ResourceTag/snoozedb:managed": "true"
+          }
+        }
+      },
+      {
+        "Sid": "OptedInRemoveTags",
+        "Effect": "Allow",
+        "Action": [
+          "rds:RemoveTagsFromResource",
+          "ec2:DeleteTags",
+          "eks:UntagResource"
+        ],
+        "Resource": [
+          "arn:${AWS::Partition}:rds:*:${AWS::AccountId}:db:*",
+          "arn:${AWS::Partition}:ec2:*:${AWS::AccountId}:instance/*",
+          "arn:${AWS::Partition}:eks:*:${AWS::AccountId}:cluster/*",
+          "arn:${AWS::Partition}:eks:*:${AWS::AccountId}:nodegroup/*"
+        ],
+        "Condition": {
+          "ForAllValues:StringLike": {
+            "aws:TagKeys": "snoozedb:tag:*"
+          },
+          "Null": {
+            "aws:TagKeys": "false"
+          },
+          "StringEquals": {
+            "aws:ResourceTag/snoozedb:managed": "true"
+          }
+        }
+      },
+      {
+        "Sid": "StartDependencies",
+        "Effect": "Allow",
+        "Action": [
+          "rds:StartDBInstance",
+          "ec2:StartInstances"
+        ],
+        "Resource": [
+          "arn:${AWS::Partition}:rds:*:${AWS::AccountId}:db-capacity-reservation:*",
+          "arn:${AWS::Partition}:license-manager:*:${AWS::AccountId}:license-configuration:*",
+          "arn:${AWS::Partition}:resource-groups:*:${AWS::AccountId}:group/*"
+        ]
+      },
+      {
+        "Sid": "ResumeEksGroups",
+        "Effect": "Allow",
+        "Action": [
+          "autoscaling:ResumeProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringLike": {
+            "autoscaling:ResourceTag/eks:cluster-name": "*"
+          }
+        }
+      },
+      {
+        "Sid": "DenySnoozedbEnabled",
+        "Effect": "Deny",
+        "Action": [
+          "rds:StopDBInstance",
+          "ec2:StopInstances",
+          "redshift:PauseCluster",
+          "eks:UpdateNodegroupConfig",
+          "ecs:UpdateService",
+          "application-autoscaling:RegisterScalableTarget",
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/snoozedb:enabled": "false"
+          }
+        }
+      },
+      {
+        "Sid": "DenyEnv",
+        "Effect": "Deny",
+        "Action": [
+          "rds:StopDBInstance",
+          "ec2:StopInstances",
+          "redshift:PauseCluster",
+          "eks:UpdateNodegroupConfig",
+          "ecs:UpdateService",
+          "application-autoscaling:RegisterScalableTarget",
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/env": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      },
+      {
+        "Sid": "DenyEnvironment",
+        "Effect": "Deny",
+        "Action": [
+          "rds:StopDBInstance",
+          "ec2:StopInstances",
+          "redshift:PauseCluster",
+          "eks:UpdateNodegroupConfig",
+          "ecs:UpdateService",
+          "application-autoscaling:RegisterScalableTarget",
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/environment": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      },
+      {
+        "Sid": "DenyStage",
+        "Effect": "Deny",
+        "Action": [
+          "rds:StopDBInstance",
+          "ec2:StopInstances",
+          "redshift:PauseCluster",
+          "eks:UpdateNodegroupConfig",
+          "ecs:UpdateService",
+          "application-autoscaling:RegisterScalableTarget",
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/stage": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      },
+      {
+        "Sid": "DenySnoozedbEnv",
+        "Effect": "Deny",
+        "Action": [
+          "rds:StopDBInstance",
+          "ec2:StopInstances",
+          "redshift:PauseCluster",
+          "eks:UpdateNodegroupConfig",
+          "ecs:UpdateService",
+          "application-autoscaling:RegisterScalableTarget",
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/snoozedb:env": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      },
+      {
+        "Sid": "DenySnoozedbEnvironment",
+        "Effect": "Deny",
+        "Action": [
+          "rds:StopDBInstance",
+          "ec2:StopInstances",
+          "redshift:PauseCluster",
+          "eks:UpdateNodegroupConfig",
+          "ecs:UpdateService",
+          "application-autoscaling:RegisterScalableTarget",
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/snoozedb:environment": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      },
+      {
+        "Sid": "DenySnoozedbTagEnv",
+        "Effect": "Deny",
+        "Action": [
+          "rds:StopDBInstance",
+          "ec2:StopInstances",
+          "redshift:PauseCluster",
+          "eks:UpdateNodegroupConfig",
+          "ecs:UpdateService",
+          "application-autoscaling:RegisterScalableTarget",
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/snoozedb:tag:env": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      },
+      {
+        "Sid": "DenySnoozedbTagEnvironment",
+        "Effect": "Deny",
+        "Action": [
+          "rds:StopDBInstance",
+          "ec2:StopInstances",
+          "redshift:PauseCluster",
+          "eks:UpdateNodegroupConfig",
+          "ecs:UpdateService",
+          "application-autoscaling:RegisterScalableTarget",
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/snoozedb:tag:environment": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      },
+      {
+        "Sid": "KeepSnoozedbTagEnv",
+        "Effect": "Deny",
+        "Action": [
+          "rds:AddTagsToResource",
+          "ec2:CreateTags",
+          "eks:TagResource",
+          "rds:RemoveTagsFromResource",
+          "ec2:DeleteTags",
+          "eks:UntagResource"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "ForAnyValue:StringEqualsIgnoreCase": {
+            "aws:TagKeys": "snoozedb:tag:env"
+          },
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/snoozedb:tag:env": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      },
+      {
+        "Sid": "KeepSnoozedbTagEnvironment",
+        "Effect": "Deny",
+        "Action": [
+          "rds:AddTagsToResource",
+          "ec2:CreateTags",
+          "eks:TagResource",
+          "rds:RemoveTagsFromResource",
+          "ec2:DeleteTags",
+          "eks:UntagResource"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "ForAnyValue:StringEqualsIgnoreCase": {
+            "aws:TagKeys": "snoozedb:tag:environment"
+          },
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/snoozedb:tag:environment": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      }
+    ],
+    "account_wide": [
+      {
+        "Sid": "Read",
+        "Effect": "Allow",
+        "Action": [
+          "ec2:DescribeInstances",
+          "eks:ListClusters",
+          "autoscaling:DescribeAutoScalingGroups",
+          "ecs:ListClusters",
+          "ecs:DescribeClusters",
+          "ecs:ListServices",
+          "ecs:DescribeServices",
+          "ecs:DescribeTaskDefinition",
+          "application-autoscaling:DescribeScalableTargets",
+          "application-autoscaling:ListTagsForResource",
+          "redshift:DescribeClusters",
+          "redshift:DescribeDataSharesForProducer",
+          "redshift:DescribeInboundIntegrations",
+          "ec2:DescribeRegions",
+          "rds:DescribeDBInstances",
+          "rds:ListTagsForResource",
+          "rds:DescribeReservedDBInstances",
+          "rds:DescribeDBSnapshots",
+          "cloudtrail:LookupEvents",
+          "ec2:DescribeInstanceStatus",
+          "ec2:DescribeReservedInstances",
+          "ce:GetSavingsPlansCoverage",
+          "cloudwatch:GetMetricData",
+          "ec2:DescribeVolumes",
+          "ec2:DescribeImages",
+          "ec2:DescribeSnapshots",
+          "ec2:DescribeAddresses",
+          "ec2:DescribeNatGateways",
+          "elasticloadbalancing:DescribeLoadBalancers",
+          "elasticloadbalancing:DescribeTargetGroups",
+          "elasticloadbalancing:DescribeTargetHealth",
+          "ec2:DescribeVpcEndpoints",
+          "ec2:DescribeInstanceCreditSpecifications",
+          "rds:DescribeDBClusters",
+          "rds:DescribeDBMajorEngineVersions",
+          "eks:DescribeClusterVersions",
+          "ec2:DescribeSpotPriceHistory",
+          "s3:ListAllMyBuckets",
+          "s3:ListBucketMultipartUploads",
+          "s3:ListMultipartUploadParts",
+          "s3:GetLifecycleConfiguration",
+          "sagemaker:ListEndpoints",
+          "sagemaker:DescribeEndpoint",
+          "sagemaker:DescribeEndpointConfig",
+          "fsx:DescribeFileSystems",
+          "lambda:ListFunctions",
+          "lambda:ListProvisionedConcurrencyConfigs",
+          "lambda:ListAliases",
+          "elasticache:DescribeReplicationGroups",
+          "elasticache:DescribeCacheClusters",
+          "rds:DescribeDBClusterSnapshots",
+          "ecr:DescribeRepositories",
+          "ecr:DescribeImages",
+          "ce:GetCostAndUsage"
+        ],
+        "Resource": "*"
+      },
+      {
+        "Sid": "ReadEks",
+        "Effect": "Allow",
+        "Action": [
+          "eks:DescribeCluster",
+          "eks:ListNodegroups",
+          "eks:DescribeNodegroup",
+          "eks:ListFargateProfiles",
+          "eks:DescribeUpdate"
+        ],
+        "Resource": [
+          "arn:${AWS::Partition}:eks:*:${AWS::AccountId}:cluster/*",
+          "arn:${AWS::Partition}:eks:*:${AWS::AccountId}:nodegroup/*"
+        ]
+      },
+      {
+        "Sid": "ReadOwnRole",
+        "Effect": "Allow",
+        "Action": [
+          "iam:GetRole"
+        ],
+        "Resource": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/SnoozeDBAccessRole"
+      },
+      {
+        "Sid": "AccountInstances",
+        "Effect": "Allow",
+        "Action": [
+          "rds:StartDBInstance",
+          "rds:StopDBInstance",
+          "ec2:StartInstances",
+          "ec2:StopInstances"
+        ],
+        "Resource": "*"
+      },
+      {
+        "Sid": "AccountRedshift",
+        "Effect": "Allow",
+        "Action": [
+          "redshift:PauseCluster",
+          "redshift:ResumeCluster"
+        ],
+        "Resource": "arn:${AWS::Partition}:redshift:*:${AWS::AccountId}:cluster:*"
+      },
+      {
+        "Sid": "AccountEks",
+        "Effect": "Allow",
+        "Action": [
+          "eks:UpdateNodegroupConfig"
+        ],
+        "Resource": "arn:${AWS::Partition}:eks:*:${AWS::AccountId}:nodegroup/*"
+      },
+      {
+        "Sid": "AccountEksGroups",
+        "Effect": "Allow",
+        "Action": [
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringLike": {
+            "autoscaling:ResourceTag/eks:cluster-name": "*"
+          }
+        }
+      },
+      {
+        "Sid": "AccountEcs",
+        "Effect": "Allow",
+        "Action": [
+          "ecs:UpdateService"
+        ],
+        "Resource": "arn:${AWS::Partition}:ecs:*:${AWS::AccountId}:service/*"
+      },
+      {
+        "Sid": "AccountEcsScaling",
+        "Effect": "Allow",
+        "Action": [
+          "application-autoscaling:RegisterScalableTarget"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEquals": {
+            "application-autoscaling:service-namespace": "ecs",
+            "application-autoscaling:scalable-dimension": "ecs:service:DesiredCount"
+          }
+        }
+      },
+      {
+        "Sid": "AccountAddTags",
+        "Effect": "Allow",
+        "Action": [
+          "rds:AddTagsToResource",
+          "ec2:CreateTags",
+          "eks:TagResource"
+        ],
+        "Resource": [
+          "arn:${AWS::Partition}:rds:*:${AWS::AccountId}:db:*",
+          "arn:${AWS::Partition}:ec2:*:${AWS::AccountId}:instance/*",
+          "arn:${AWS::Partition}:eks:*:${AWS::AccountId}:cluster/*",
+          "arn:${AWS::Partition}:eks:*:${AWS::AccountId}:nodegroup/*"
+        ],
+        "Condition": {
+          "ForAllValues:StringLike": {
+            "aws:TagKeys": [
+              "snoozedb:tag:*",
+              "snoozedb:env"
+            ]
+          },
+          "Null": {
+            "aws:TagKeys": "false"
+          },
+          "StringEqualsIfExists": {
+            "aws:RequestTag/snoozedb:env": "production"
+          }
+        }
+      },
+      {
+        "Sid": "AccountRemoveTags",
+        "Effect": "Allow",
+        "Action": [
+          "rds:RemoveTagsFromResource",
+          "ec2:DeleteTags",
+          "eks:UntagResource"
+        ],
+        "Resource": [
+          "arn:${AWS::Partition}:rds:*:${AWS::AccountId}:db:*",
+          "arn:${AWS::Partition}:ec2:*:${AWS::AccountId}:instance/*",
+          "arn:${AWS::Partition}:eks:*:${AWS::AccountId}:cluster/*",
+          "arn:${AWS::Partition}:eks:*:${AWS::AccountId}:nodegroup/*"
+        ],
+        "Condition": {
+          "ForAllValues:StringLike": {
+            "aws:TagKeys": "snoozedb:tag:*"
+          },
+          "Null": {
+            "aws:TagKeys": "false"
+          }
+        }
+      },
+      {
+        "Sid": "ResumeEksGroups",
+        "Effect": "Allow",
+        "Action": [
+          "autoscaling:ResumeProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringLike": {
+            "autoscaling:ResourceTag/eks:cluster-name": "*"
+          }
+        }
+      },
+      {
+        "Sid": "DenySnoozedbEnabled",
+        "Effect": "Deny",
+        "Action": [
+          "rds:StopDBInstance",
+          "ec2:StopInstances",
+          "redshift:PauseCluster",
+          "eks:UpdateNodegroupConfig",
+          "ecs:UpdateService",
+          "application-autoscaling:RegisterScalableTarget",
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/snoozedb:enabled": "false"
+          }
+        }
+      },
+      {
+        "Sid": "DenyEnv",
+        "Effect": "Deny",
+        "Action": [
+          "rds:StopDBInstance",
+          "ec2:StopInstances",
+          "redshift:PauseCluster",
+          "eks:UpdateNodegroupConfig",
+          "ecs:UpdateService",
+          "application-autoscaling:RegisterScalableTarget",
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/env": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      },
+      {
+        "Sid": "DenyEnvironment",
+        "Effect": "Deny",
+        "Action": [
+          "rds:StopDBInstance",
+          "ec2:StopInstances",
+          "redshift:PauseCluster",
+          "eks:UpdateNodegroupConfig",
+          "ecs:UpdateService",
+          "application-autoscaling:RegisterScalableTarget",
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/environment": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      },
+      {
+        "Sid": "DenyStage",
+        "Effect": "Deny",
+        "Action": [
+          "rds:StopDBInstance",
+          "ec2:StopInstances",
+          "redshift:PauseCluster",
+          "eks:UpdateNodegroupConfig",
+          "ecs:UpdateService",
+          "application-autoscaling:RegisterScalableTarget",
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/stage": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      },
+      {
+        "Sid": "DenySnoozedbEnv",
+        "Effect": "Deny",
+        "Action": [
+          "rds:StopDBInstance",
+          "ec2:StopInstances",
+          "redshift:PauseCluster",
+          "eks:UpdateNodegroupConfig",
+          "ecs:UpdateService",
+          "application-autoscaling:RegisterScalableTarget",
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/snoozedb:env": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      },
+      {
+        "Sid": "DenySnoozedbEnvironment",
+        "Effect": "Deny",
+        "Action": [
+          "rds:StopDBInstance",
+          "ec2:StopInstances",
+          "redshift:PauseCluster",
+          "eks:UpdateNodegroupConfig",
+          "ecs:UpdateService",
+          "application-autoscaling:RegisterScalableTarget",
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/snoozedb:environment": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      },
+      {
+        "Sid": "DenySnoozedbTagEnv",
+        "Effect": "Deny",
+        "Action": [
+          "rds:StopDBInstance",
+          "ec2:StopInstances",
+          "redshift:PauseCluster",
+          "eks:UpdateNodegroupConfig",
+          "ecs:UpdateService",
+          "application-autoscaling:RegisterScalableTarget",
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/snoozedb:tag:env": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      },
+      {
+        "Sid": "DenySnoozedbTagEnvironment",
+        "Effect": "Deny",
+        "Action": [
+          "rds:StopDBInstance",
+          "ec2:StopInstances",
+          "redshift:PauseCluster",
+          "eks:UpdateNodegroupConfig",
+          "ecs:UpdateService",
+          "application-autoscaling:RegisterScalableTarget",
+          "autoscaling:SuspendProcesses"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/snoozedb:tag:environment": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      },
+      {
+        "Sid": "KeepSnoozedbTagEnv",
+        "Effect": "Deny",
+        "Action": [
+          "rds:AddTagsToResource",
+          "ec2:CreateTags",
+          "eks:TagResource",
+          "rds:RemoveTagsFromResource",
+          "ec2:DeleteTags",
+          "eks:UntagResource"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "ForAnyValue:StringEqualsIgnoreCase": {
+            "aws:TagKeys": "snoozedb:tag:env"
+          },
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/snoozedb:tag:env": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      },
+      {
+        "Sid": "KeepSnoozedbTagEnvironment",
+        "Effect": "Deny",
+        "Action": [
+          "rds:AddTagsToResource",
+          "ec2:CreateTags",
+          "eks:TagResource",
+          "rds:RemoveTagsFromResource",
+          "ec2:DeleteTags",
+          "eks:UntagResource"
+        ],
+        "Resource": "*",
+        "Condition": {
+          "ForAnyValue:StringEqualsIgnoreCase": {
+            "aws:TagKeys": "snoozedb:tag:environment"
+          },
+          "StringEqualsIgnoreCase": {
+            "aws:ResourceTag/snoozedb:tag:environment": [
+              "prod",
+              "production",
+              "live"
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
