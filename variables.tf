@@ -10,7 +10,7 @@ variable "access_mode" {
 
 variable "external_id" {
   type        = string
-  description = "External ID of the connection, shown by SnoozeDB when you add the AWS account."
+  description = "External ID of the connection. It is the default of `ExternalId` in the CloudFormation template that you can download from SnoozeDB when you add the AWS account."
 
   validation {
     condition     = can(regex("^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$", var.external_id))

@@ -27,7 +27,6 @@
       "s3-recommendations",
       "sagemaker-idle-recommendations",
       "fsx-idle-recommendations",
-      "lambda-idle-recommendations",
       "elasticache-recommendations",
       "redshift-idle-recommendations",
       "aurora-snapshot-management",
@@ -35,7 +34,7 @@
       "cost-explorer",
       "activity-metrics"
     ],
-    "sha256": "c5bd90d96bb4558d66667b4cb9dd6001df8eab144c1e819b37c67dd4db0d804f"
+    "sha256": "ada7afa6abc2ecde2b64aaafd5c3b610a2750416fc94b9e1d46ec23c31a52993"
   },
   "read_only/all": {
     "access_mode": "read_only",
@@ -327,7 +326,6 @@
       "s3-recommendations",
       "sagemaker-idle-recommendations",
       "fsx-idle-recommendations",
-      "lambda-idle-recommendations",
       "elasticache-recommendations",
       "redshift-idle-recommendations",
       "aurora-snapshot-management",
@@ -335,7 +333,7 @@
       "cost-explorer",
       "activity-metrics"
     ],
-    "sha256": "2bf8447cd4f056513c42aec3b44b765064bc0e1234392667997aa2c0aa28b7ee"
+    "sha256": "e6d18b6b9a7728d2e3c5db4af6b403ac42d7aa338d15367c6bdff336ed2c956a"
   },
   "tag_scoped/all": {
     "access_mode": "tag_scoped",
@@ -627,7 +625,6 @@
       "s3-recommendations",
       "sagemaker-idle-recommendations",
       "fsx-idle-recommendations",
-      "lambda-idle-recommendations",
       "elasticache-recommendations",
       "redshift-idle-recommendations",
       "aurora-snapshot-management",
@@ -635,7 +632,7 @@
       "cost-explorer",
       "activity-metrics"
     ],
-    "sha256": "7e61ada59ac7f224b050d1a11ead95e4e4ff0d751b36210d68cafe420f9cd44b"
+    "sha256": "4ced8c2227779cf7deb898ef235a462124a2e95a821ab55de802d84e920b2e63"
   },
   "account_wide/all": {
     "access_mode": "account_wide",
