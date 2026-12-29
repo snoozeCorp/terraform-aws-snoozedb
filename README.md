@@ -5,9 +5,6 @@ AWS account and, if you allow it, to stop and start your non-production resource
 
 It gives the same permissions as the CloudFormation template that SnoozeDB offers.
 
-> **Not released yet.** Version 1.0.0 will be tagged once SnoozeDB supports access modes in production.
-> Until then, do not use this module.
-
 ## Usage
 
 ```hcl
@@ -15,8 +12,8 @@ module "snoozedb" {
   source = "github.com/snoozeCorp/terraform-aws-snoozedb?ref=v1.0.0"
 
   access_mode            = "tag_scoped"
-  external_id            = "<external ID shown by SnoozeDB>"
-  snoozedb_principal_arn = "<ARN of the SnoozeDB identity>"
+  external_id            = "<ExternalId from the template>"
+  snoozedb_principal_arn = "<SnoozeDBPrincipalArn from the template>"
 }
 
 output "snoozedb_role_arn" {
@@ -24,10 +21,15 @@ output "snoozedb_role_arn" {
 }
 ```
 
-1. In SnoozeDB, start adding an AWS account and copy the external ID.
-2. Download the CloudFormation template from the same screen and copy the default value of
-   `SnoozeDBPrincipalArn`.
-3. Run `terraform apply`, then paste `snoozedb_role_arn` in SnoozeDB.
+1. In SnoozeDB, start adding an AWS account: enter its name and ID, then continue to the IAM setup.
+2. Choose "Or download the template manually". Do not deploy this file: copy the default values of
+   `ExternalId` and `SnoozeDBPrincipalArn` from it.
+3. Run `terraform apply` in the AWS account whose ID you entered.
+4. Return to SnoozeDB and choose "Verify connection". There is no ARN to paste: SnoozeDB finds the
+   role from the account ID and the role name.
+
+Keep the SnoozeDB page open until you verify. If you reload it, or go back and continue again,
+SnoozeDB creates a new external ID: download the template again, update `external_id` and apply.
 
 ## Access modes
 
@@ -59,17 +61,21 @@ tags = {
 }
 ```
 
-SnoozeDB writes classification tags that start with `snoozedb:tag:`. To keep `terraform apply` from
-removing them, ignore that prefix. Do not ignore `snoozedb:`, or Terraform will no longer manage
-`snoozedb:managed`:
+SnoozeDB writes classification tags that start with `snoozedb:tag:`, and `snoozedb:env=production`
+when you protect a resource. To keep `terraform apply` from removing them, and the production
+protection with them, ignore both in your existing AWS provider. Do not ignore the prefix
+`snoozedb:`, or Terraform will no longer manage `snoozedb:managed`:
 
 ```hcl
 provider "aws" {
   ignore_tags {
+    keys         = ["snoozedb:env"]
     key_prefixes = ["snoozedb:tag:"]
   }
 }
 ```
+
+Terraform then ignores `snoozedb:env` in your code too: use `env` or `environment` to mark production.
 
 ## Inputs
 
@@ -85,7 +91,7 @@ provider "aws" {
 
 | Name | Description |
 |------|-------------|
-| `role_arn` | ARN to paste in SnoozeDB |
+| `role_arn` | ARN of the role. SnoozeDB does not ask for it |
 | `policy_json` | Permissions given to SnoozeDB, for review or policy checks |
 
 ## Permission modules
@@ -120,7 +126,6 @@ Included by default:
 - `s3-recommendations`
 - `sagemaker-idle-recommendations`
 - `fsx-idle-recommendations`
-- `lambda-idle-recommendations`
 - `elasticache-recommendations`
 - `redshift-idle-recommendations`
 - `aurora-snapshot-management`
@@ -130,6 +135,7 @@ Included by default:
 
 Off by default:
 
+- `lambda-idle-recommendations`
 - `ecs-management`
 - `redshift-management`
 - `rds-reserved-instances`
@@ -139,9 +145,16 @@ Off by default:
 ## Moving from CloudFormation
 
 The role name is fixed, because SnoozeDB reads the access mode from the role with that name. A role
-created by the CloudFormation stack must therefore be removed first: delete the stack, then run
-`terraform apply` with the same external ID. SnoozeDB has no access in between, so do it when no stop
-or start is scheduled.
+created by the CloudFormation stack must therefore be removed first:
+
+1. If the Outputs tab of the stack does not show `AccessMode`, update the stack with the latest
+   template from SnoozeDB.
+2. Copy `ExternalId`, `TrustedPrincipalArn` and `AccessMode` from the Outputs tab to `external_id`,
+   `snoozedb_principal_arn` and `access_mode`. Set `modules` to match your selection in SnoozeDB.
+3. Delete the stack, then run `terraform apply`.
+
+SnoozeDB has no access between the last two actions, so do it when no stop or start is scheduled and
+no cluster is going to sleep or waking.
 
 ## Development
 

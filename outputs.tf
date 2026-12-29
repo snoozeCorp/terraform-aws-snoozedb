@@ -1,5 +1,5 @@
 output "role_arn" {
-  description = "ARN of the role, to paste in SnoozeDB."
+  description = "ARN of the role. SnoozeDB does not ask for it."
   value       = aws_iam_role.snoozedb.arn
 
   # The connection check needs the permissions, not only the role.

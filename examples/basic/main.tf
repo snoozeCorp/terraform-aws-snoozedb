@@ -15,12 +15,12 @@ provider "aws" {
 
 variable "snoozedb_external_id" {
   type        = string
-  description = "External ID shown by SnoozeDB."
+  description = "ExternalId default in the CloudFormation template from SnoozeDB."
 }
 
 variable "snoozedb_principal_arn" {
   type        = string
-  description = "ARN of the SnoozeDB identity."
+  description = "SnoozeDBPrincipalArn default in the same template."
 }
 
 module "snoozedb" {
@@ -32,6 +32,6 @@ module "snoozedb" {
 }
 
 output "snoozedb_role_arn" {
-  description = "ARN to paste in SnoozeDB."
+  description = "ARN of the role. SnoozeDB does not ask for it."
   value       = module.snoozedb.role_arn
 }
